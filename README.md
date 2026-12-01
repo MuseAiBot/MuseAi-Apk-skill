@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Apk-skill&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Apk-skill banner" />
+# MuseAi-Apk-skill
+> APK Tester Skill - Muse tests an Android APK itself on a virtual phone: runs it on a configured AVD, walks a JSON-defined flow, checks logcat, and produces a PASS/FAIL report with screenshots.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 # MuseAi-Skill-apk-testing
 
 <img width="1279" height="698" alt="Screenshot 2026-10-23 192745" src="https://github.com/user-attachments/assets/5ce04429-0f44-42a7-afd1-b86519ad7f3e" />
