@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Apk-skill, please cite it as below."
+type: software
+title: MuseAi-Apk-skill
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "APK Tester Skill - Muse tests an Android APK itself on a virtual phone: runs it on a configured AVD, walks a JSON-defined flow, checks logcat, and produces a PASS/FAIL report with screenshots."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Apk-skill"
+url: "https://museaibot.github.io/MuseAi-Apk-skill/"
+license: MIT
+keywords:
+  - android
+  - android-app
+  - apk
+  - fedpromptly
+  - html
+  - mobile
+  - muse-ai
+  - museai
