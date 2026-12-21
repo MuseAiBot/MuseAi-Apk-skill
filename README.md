@@ -2,7 +2,7 @@
 
 # MuseAi-Apk-skill
 
-![MuseAi-Apk-skill](assets/hero.svg)
+
 > APK Tester Skill - Muse tests an Android APK itself on a virtual phone: runs it on a configured AVD, walks a JSON-defined flow, checks logcat, and produces a PASS/FAIL report with screenshots.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
